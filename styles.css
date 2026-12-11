@@ -38,6 +38,7 @@ html, body {
 
 .app-shell {
   max-width: 480px;
+  min-height: 100vh;
   min-height: 100dvh;
   margin: 0 auto;
   background: var(--bg);
@@ -873,6 +874,7 @@ html, body {
 .bottom-sheet {
   width: 100%;
   max-width: 480px;
+  max-height: 92vh;
   max-height: 92dvh;
   overflow-y: auto;
   background: var(--surface);

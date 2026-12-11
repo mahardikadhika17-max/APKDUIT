@@ -1,20 +1,20 @@
-const CACHE_NAME = 'keuanganku-v1.0.0';
+const CACHE_NAME = 'keuanganku-v1.0.2';
 const APP_SHELL = [
   './',
   './index.html',
   './styles.css',
   './manifest.webmanifest',
-  './icons/icon.svg',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable.png',
-  './icons/apple-touch-icon.png',
-  './src/constants.js',
-  './src/format.js',
-  './src/db.js',
-  './src/analytics.js',
-  './src/charts.js',
-  './src/app.js'
+  './icon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable.png',
+  './apple-touch-icon.png',
+  './constants.js',
+  './format.js',
+  './db.js',
+  './analytics.js',
+  './charts.js',
+  './app.js'
 ];
 
 self.addEventListener('install', (event) => {
